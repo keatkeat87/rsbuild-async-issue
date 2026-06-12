@@ -1,0 +1,15 @@
+{
+  "name": "rsbuild-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rsbuild build",
+    "dev": "rsbuild --open",
+    "preview": "rsbuild preview"
+  },
+  "devDependencies": {
+    "@rsbuild/core": "^2.0.11",
+    "typescript": "^6.0.3"
+  }
+}
